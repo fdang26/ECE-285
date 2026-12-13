@@ -1,0 +1,7 @@
+numpy
+scikit-image
+matplotlib
+medmnist
+torch            # pick the build that matches your GPU, see README "Setup"
+diffusers==0.31.0
+huggingface-hub>=0.23.2,<1.0
